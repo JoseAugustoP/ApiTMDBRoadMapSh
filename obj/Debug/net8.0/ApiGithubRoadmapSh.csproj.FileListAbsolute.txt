@@ -1,0 +1,16 @@
+C:\Users\perei\OneDrive\Área de Trabalho\ApiGithubRoadmapSh\bin\Debug\net8.0\ApiGithubRoadmapSh.exe
+C:\Users\perei\OneDrive\Área de Trabalho\ApiGithubRoadmapSh\bin\Debug\net8.0\ApiGithubRoadmapSh.deps.json
+C:\Users\perei\OneDrive\Área de Trabalho\ApiGithubRoadmapSh\bin\Debug\net8.0\ApiGithubRoadmapSh.runtimeconfig.json
+C:\Users\perei\OneDrive\Área de Trabalho\ApiGithubRoadmapSh\bin\Debug\net8.0\ApiGithubRoadmapSh.runtimeconfig.dev.json
+C:\Users\perei\OneDrive\Área de Trabalho\ApiGithubRoadmapSh\bin\Debug\net8.0\ApiGithubRoadmapSh.dll
+C:\Users\perei\OneDrive\Área de Trabalho\ApiGithubRoadmapSh\bin\Debug\net8.0\ApiGithubRoadmapSh.pdb
+C:\Users\perei\OneDrive\Área de Trabalho\ApiGithubRoadmapSh\obj\Debug\net8.0\ApiGithubRoadmapSh.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\perei\OneDrive\Área de Trabalho\ApiGithubRoadmapSh\obj\Debug\net8.0\ApiGithubRoadmapSh.AssemblyInfoInputs.cache
+C:\Users\perei\OneDrive\Área de Trabalho\ApiGithubRoadmapSh\obj\Debug\net8.0\ApiGithubRoadmapSh.AssemblyInfo.cs
+C:\Users\perei\OneDrive\Área de Trabalho\ApiGithubRoadmapSh\obj\Debug\net8.0\ApiGithubRoadmapSh.csproj.CoreCompileInputs.cache
+C:\Users\perei\OneDrive\Área de Trabalho\ApiGithubRoadmapSh\obj\Debug\net8.0\ApiGithubRoadmapSh.dll
+C:\Users\perei\OneDrive\Área de Trabalho\ApiGithubRoadmapSh\obj\Debug\net8.0\refint\ApiGithubRoadmapSh.dll
+C:\Users\perei\OneDrive\Área de Trabalho\ApiGithubRoadmapSh\obj\Debug\net8.0\ApiGithubRoadmapSh.pdb
+C:\Users\perei\OneDrive\Área de Trabalho\ApiGithubRoadmapSh\obj\Debug\net8.0\ApiGithubRoadmapSh.genruntimeconfig.cache
+C:\Users\perei\OneDrive\Área de Trabalho\ApiGithubRoadmapSh\obj\Debug\net8.0\ref\ApiGithubRoadmapSh.dll
+C:\Users\perei\OneDrive\Área de Trabalho\ApiGithubRoadmapSh\obj\Debug\net8.0\ApiGithu.55C3C9B4.Up2Date
